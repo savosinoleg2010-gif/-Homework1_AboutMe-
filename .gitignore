@@ -1,0 +1,6 @@
+# Visual Studio / Rider
+.idea/
+
+# Build outputs
+bin/
+obj/
