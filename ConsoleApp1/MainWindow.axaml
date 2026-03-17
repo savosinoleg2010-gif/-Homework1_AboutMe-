@@ -1,0 +1,44 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="ConsoleApp1.MainWindow"
+        Title="Портфолио: [Савосин Олег]"
+        Width="300" Height="450"
+        CanResize="False"
+        WindowStartupLocation="CenterScreen">
+    <StackPanel Margin="20" Spacing="15">
+        <!-- Заголовок: Имя -->
+        <TextBlock Text="Савосин Олег" 
+                   FontSize="24" 
+                   FontWeight="Bold"
+                   HorizontalAlignment="Center"/>
+        
+        <!-- Описание -->
+        <TextBlock Text="Студент 1 курса, люблю C# и War thunder" 
+                   FontSize="14"
+                   TextWrapping="Wrap"
+                   HorizontalAlignment="Center"
+                   Margin="0,10"/>
+        
+        <!-- Секретная информация (скрыта по умолчанию) -->
+        <TextBlock x:Name="SecretTextBlock"
+                   Text="Интересный факт обо мне: я дружу с ходячей энциклопедией"
+                   FontSize="12"
+                   TextWrapping="Wrap"
+                   Foreground="DarkBlue"
+                   IsVisible="False"
+                   Margin="0,10"/>
+        
+        <!-- Панель кнопок -->
+        <StackPanel Orientation="Horizontal" 
+                    HorizontalAlignment="Center"
+                    Spacing="10"
+                    Margin="0,20">
+            <Button Content="Показать секрет" 
+                    Click="ShowSecretButton_OnClick"
+                    Width="140"/>
+            <Button Content="Выход" 
+                    Click="ExitButton_OnClick"
+                    Width="100"/>
+        </StackPanel>
+    </StackPanel>
+</Window>
